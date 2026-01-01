@@ -1,0 +1,9 @@
+opencv-python>=4.8.0
+mediapipe==0.10.9
+numpy>=1.24.0,<2.3.0
+pygame>=2.5.0
+
+# Note: If you're using Python 3.13, MediaPipe may have compatibility issues.
+# Consider using Python 3.11 or 3.12, or try: pip3 install mediapipe --no-binary mediapipe
+
+
